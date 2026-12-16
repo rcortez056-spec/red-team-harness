@@ -1,4 +1,4 @@
 title: red-team-harness
-description: Attack your own AI agent and see what breaks: prompt injection, secret leaks and tool misuse, checked with plain rules. Python, no dependencies.
+description: "Attack your own AI agent and see what breaks: prompt injection, secret leaks and tool misuse, checked with plain rules. Python, no dependencies."
 theme: jekyll-theme-minimal
 show_downloads: false
